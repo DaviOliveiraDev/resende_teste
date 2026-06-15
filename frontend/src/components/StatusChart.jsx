@@ -51,7 +51,7 @@ const StatusChart = ({ data }) => {
     <div className="chart-container">
       <h3>Atendimentos por Status</h3>
       <div style={{ width: '100%', height: 260 }}>
-        <ResponsiveContainer>
+        <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
           <BarChart
             data={data}
             margin={{ top: 10, right: 10, left: -20, bottom: 5 }}
