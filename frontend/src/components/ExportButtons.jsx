@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { getAtendimentos } from '../services/api';
 import { jsPDF } from 'jspdf';
-import 'jspdf-autotable';
+import autoTable from 'jspdf-autotable';
 
 /**
  * Componente ExportButtons - Botões para exportar dados para CSV e PDF
@@ -113,7 +113,7 @@ const ExportButtons = ({ filters }) => {
     ]);
 
     // Tabela
-    doc.autoTable({
+    autoTable(doc, {
       startY: 26,
       head: [['Cliente', 'Data', 'Hora', 'Advogado', 'Área Jurídica', 'Status', 'Valor']],
       body: tableRows,
